@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# BEATRICE SEWAAH BOATENG
+# BEATRICE SEWAAH-BOATENG
 
 ### CYBERSECURITY • DIGITAL PRIVACY • TECHNOLOGY & INNOVATION
 
@@ -17,9 +17,9 @@
 
 ---
 
-## <span style="color:#5B1E32">01 / ABOUT ME</span>
+## <span style="color:#5B1E32"> ABOUT ME</span>
 
-Hello! I'm **Beatrice Sewaah Boateng**, a Cybersecurity and Information Assurance student at Western Governors University (WGU).
+Hello! I'm **Beatrice Sewaah-Boateng**, a Cybersecurity and Information Assurance student at Western Governors University (WGU).
 
 I'm passionate about digital security, privacy, and using technology to solve real-world problems.
 
@@ -31,7 +31,7 @@ I'm currently focused on developing practical skills through independent project
 
 ---
 
-## <span style="color:#5B1E32">02 / PASSION PROJECTS</span>
+## <span style="color:#5B1E32"> PASSION PROJECTS</span>
 
 Creative cybersecurity concepts focused on real-world problems.
 
@@ -46,7 +46,7 @@ Creative cybersecurity concepts focused on real-world problems.
 
 ---
 
-## <span style="color:#5B1E32">03 / TECHNOLOGIES & TOOLS</span>
+## <span style="color:#5B1E32"> TECHNOLOGIES & TOOLS</span>
 
 **Currently Learning**
 
@@ -65,7 +65,7 @@ Creative cybersecurity concepts focused on real-world problems.
 
 ---
 
-## <span style="color:#5B1E32">04 / CURRENT GOALS</span>
+## <span style="color:#5B1E32"> CURRENT GOALS</span>
 
 - [ ] Build a practical cybersecurity portfolio.
 - [ ] Develop stronger Python and networking skills.
@@ -76,7 +76,7 @@ Creative cybersecurity concepts focused on real-world problems.
 
 ---
 
-## <span style="color:#5B1E32">05 / BEYOND TECHNOLOGY</span>
+## <span style="color:#5B1E32"> BEYOND TECHNOLOGY</span>
 
 Outside of cybersecurity, I'm interested in entrepreneurship, business development, creative problem-solving, and leadership.
 
@@ -86,7 +86,7 @@ I enjoy connecting ideas across different industries and finding creative ways t
 
 ---
 
-## <span style="color:#5B1E32">06 / LET'S CONNECT</span>
+## <span style="color:#5B1E32"> LET'S CONNECT</span>
 
 <div align="center">
 
