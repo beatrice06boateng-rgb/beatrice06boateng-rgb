@@ -1,76 +1,59 @@
 
-# Hi, I'm Beatrice Sewaah-Boateng 👋🏾
+<h1 align="center">Beatrice Sewaah Boateng</h1>
 
-### Cybersecurity Student | Aspiring Security Professional | Technology & Innovation Enthusiast
+<h3 align="center">
+Cybersecurity Student | Technology Innovator | Digital Privacy
+</h3>
 
-I'm a Cybersecurity and Information Assurance student at **Western Governors University (WGU)** with a growing interest in digital security, privacy, threat detection, and the ways technology can be used to solve real-world problems.
+<p align="center">
+Building knowledge. Creating solutions. Securing possibilities.
+</p>
 
-I'm currently focused on turning what I learn in the classroom into practical experience through hands-on projects, independent research, and continuous experimentation. I believe cybersecurity should go beyond protecting systems. It should also protect the people who depend on them.
+---
 
-I'm particularly interested in exploring how technology can make digital spaces safer for children, women, businesses, and everyday internet users.
+## 👩🏾‍💻 About Me
 
-### 🔐 What I'm Working Toward
+I'm a Cybersecurity and Information Assurance student at Western Governors University (WGU).
 
-I'm developing my technical foundation and building a cybersecurity portfolio through projects that explore:
+I'm passionate about digital security, privacy, and using technology to solve real-world problems.
 
-- Windows and Linux security
-- Network analysis and monitoring
-- Phishing and social engineering detection
-- Digital privacy and online safety
-- Threat identification and incident investigation
-- Python scripting and security automation
+My interests include making cybersecurity more accessible, protecting vulnerable digital communities, and exploring innovative security solutions.
 
-### 🚀 Passion Projects
-
-I enjoy exploring creative ways to approach cybersecurity. Some of the independent projects I plan to develop include:
+## 🚀 Passion Projects
 
 | Project | Focus |
 |---|---|
-| 🛡️ ShieldNet | Digital footprint awareness and online safety for children |
-| 🔎 Aegis | Privacy auditing and potential stalkerware detection |
-| 🌐 Corporate Panopticon | Corporate data privacy, security histories, and OSINT research |
-| 🕵🏾 Matrix | Phishing, suspicious URL, and typosquatting detection |
+| ShieldNet | Online safety for children |
+| Aegis | Digital privacy and stalkerware auditing |
+| Corporate Panopticon | Corporate privacy and OSINT |
+| Matrix | Phishing and typosquatting detection |
 
-These projects are part of my long-term goal of making cybersecurity more understandable, accessible, and useful to everyday people.
+*These projects are currently in the planning/development stage.*
 
-### 🧰 Technologies & Tools
+## 🛠️ Technologies & Tools
 
-**Currently Learning**
 - Python
 - Windows
 - Linux
-- Networking fundamentals
-- Cybersecurity principles
-
-**Exploring**
+- Networking
 - Wireshark
 - Git & GitHub
 - VirtualBox
 - PowerShell
-- Security analysis and automation
 
-### 🎯 My Goals
+## 🎯 Goals
 
-- Build a portfolio of practical cybersecurity projects.
-- Develop stronger programming and networking skills.
-- Gain hands-on experience through cybersecurity internships and professional opportunities.
-- Explore different areas of cybersecurity to discover where I can make the greatest impact.
-- Eventually explore the intersection of cybersecurity, artificial intelligence, and emerging technology.
+- Develop practical cybersecurity skills.
+- Build an impressive project portfolio.
+- Gain industry experience through internships.
+- Explore cybersecurity and artificial intelligence.
 
-### 🌱 A Little More About Me
+## 🤝 Connect With Me
 
-Outside of technology, I'm interested in entrepreneurship, business development, creative problem-solving, and leadership. My experiences in business operations and event coordination have taught me the importance of communication, adaptability, and taking initiative.
+[LinkedIn](https://www.linkedin.com/in/beatrice-sewaah-boateng-b11a0131a/)
 
-I'm a firm believer that you don't have to know everything to get started. You just have to be willing to learn, experiment, and improve.
+---
 
-### 🤝 Let's Connect
-
-I'm always interested in connecting with cybersecurity professionals, fellow students, mentors, and people passionate about technology and innovation.
-
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/beatrice-sewaah-boateng-b11a0131a/)
-- **GitHub:** You're already here!
-
-
-*"Building knowledge, one project at a time. Making technology safer, one solution at a time."*
-
-⭐ Thanks for visiting my profile!
+<p align="center">
+  Turning curiosity into impact, one project at a time.
+</p>
