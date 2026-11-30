@@ -35,12 +35,12 @@ I'm currently focused on developing practical skills through independent project
 
 Creative cybersecurity concepts focused on real-world problems.
 
-| PROJECT | FOCUS |
+| PROJECT NAME | PURPOSE |
 |:---|:---|
-| 🛡️ **ShieldNet** | Digital footprint awareness and online safety for children. |
-| 🔐 **Aegis** | Digital privacy auditing and potential stalkerware detection. |
-| 🌐 **Corporate Panopticon** | Corporate privacy, security histories, and OSINT research. |
-| 🔎 **Matrix** | Phishing, suspicious URLs, and typosquatting detection. |
+|  **ShieldNet** | Digital footprint awareness and online safety for children. |
+|  **Aegis** | Digital privacy auditing and potential stalkerware detection. |
+|  **Corporate Panopticon** | Corporate privacy, security histories, and OSINT research. |
+|  **Matrix** | Phishing, suspicious URLs, and typosquatting detection. |
 
 *These are independent passion projects currently in the planning and development stage.*
 
